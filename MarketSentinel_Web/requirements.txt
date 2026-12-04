@@ -3,3 +3,5 @@ gunicorn
 yfinance
 numpy
 pandas
+
+openai>=1.68,<3
